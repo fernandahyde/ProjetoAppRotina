@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,400;1,500&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Palette */
+  --rose-50: #FBEAF0;
+  --rose-100: #F4C0D1;
+  --rose-400: #D4537E;
+  --rose-600: #993556;
+  --rose-800: #72243E;
+
+  --sage-50: #EAF3DE;
+  --sage-100: #C0DD97;
+  --sage-400: #639922;
+  --sage-600: #3B6D11;
+  --sage-800: #27500A;
+
+  --sky-50: #E6F1FB;
+  --sky-100: #B5D4F4;
+  --sky-400: #378ADD;
+  --sky-600: #185FA5;
+
+  --amber-50: #FAEEDA;
+  --amber-100: #FAC775;
+  --amber-400: #BA7517;
+  --amber-600: #854F0B;
+
+  --lav-50: #EEEDFE;
+  --lav-100: #CECBF6;
+  --lav-400: #7F77DD;
+  --lav-600: #534AB7;
+  --lav-800: #3C3489;
+
+  --teal-50: #E1F5EE;
+  --teal-400: #1D9E75;
+  --teal-600: #0F6E56;
+
+  /* App tokens */
+  --bg: #FDF8F4;
+  --surface: #FFFFFF;
+  --border: #EDE8E3;
+  --border-soft: #F3EEE9;
+  --text: #3A3530;
+  --muted: #9A8F88;
+  --muted-light: #C4BCB5;
+
+  /* Fonts */
+  --ff: 'Nunito', sans-serif;
+  --ff-serif: 'Lora', serif;
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --r-xl: 20px;
+  --r-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(58,53,48,0.06);
+  --shadow-md: 0 4px 12px rgba(58,53,48,0.08);
+  --shadow-lg: 0 8px 24px rgba(58,53,48,0.1);
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: var(--ff);
+  background: #EDE8E3;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: var(--ff);
+  cursor: pointer;
+}
+
+input, textarea {
+  font-family: var(--ff);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 0; }
+
+/* Animations */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pop {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.fade-up {
+  animation: fadeUp 0.35s ease both;
+}
+
+.fade-up-1 { animation-delay: 0.05s; }
+.fade-up-2 { animation-delay: 0.10s; }
+.fade-up-3 { animation-delay: 0.15s; }
+.fade-up-4 { animation-delay: 0.20s; }
+.fade-up-5 { animation-delay: 0.25s; }
